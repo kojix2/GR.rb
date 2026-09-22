@@ -6,13 +6,13 @@
 <title>
   Module: GRCommons::Fiddley::Utils
   
-    &mdash; Documentation by YARD 0.9.38
+    &mdash; Documentation by YARD 0.9.45
   
 </title>
 
-  <link rel="stylesheet" href="../../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "GRCommons::Fiddley::Utils";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -83,16 +85,15 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/gr_commons/fiddley.rb</dd>
+    <dd>lib/gr_commons/fiddley.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>NOTE: GR.rb supports 2.5 +. Unpack 1 does not work under 2.3.</p>
-
+    <p>NOTE: GR.rb supports 2.5 +. Unpack 1 does not work under 2.3.</p>
 
   </div>
 </div>
@@ -111,9 +112,7 @@
         <dt id="SIZET_FORMAT-constant" class="">SIZET_FORMAT =
           <div class="docstring">
   <div class="discussion">
-    
-<p>assumes short = 16bit, int = 32bit, long long = 64bit</p>
-
+    <p>assumes short = 16bit, int = 32bit, long long = 64bit</p>
 
   </div>
 </div>
@@ -163,9 +162,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>added.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>added.</p></div></span>
   
 </li>
 
@@ -187,9 +184,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>added.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>added.</p></div></span>
   
 </li>
 
@@ -233,14 +228,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>‘type2str` is not used in GR.rb, so deleted.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p><code>type2str</code> is not used in GR.rb, so deleted.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -260,9 +254,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>added</p>
-
+    <p>added</p>
 
   </div>
 </div>
@@ -338,7 +330,7 @@
   <span class='kw'>when</span> <span class='symbol'>:uint</span>
     <span class='id identifier rubyid_arr'>arr</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>I!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='symbol'>:bool</span>
-    <span class='lbracket'>[</span><span class='id identifier rubyid_arr'>arr</span> <span class='op'>?</span> <span class='int'>1</span> <span class='op'>:</span> <span class='int'>0</span><span class='rbracket'>]</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
+    <span class='const'>Array</span><span class='lparen'>(</span><span class='id identifier rubyid_arr'>arr</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_map'>map</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_value'>value</span><span class='op'>|</span> <span class='id identifier rubyid_value'>value</span> <span class='op'>?</span> <span class='int'>1</span> <span class='op'>:</span> <span class='int'>0</span> <span class='rbrace'>}</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='symbol'>:long</span>
     <span class='id identifier rubyid_arr'>arr</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>l!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='symbol'>:ulong</span>
@@ -375,9 +367,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>added</p>
-
+    <p>added</p>
 
   </div>
 </div>
@@ -453,7 +443,7 @@
   <span class='kw'>when</span> <span class='symbol'>:uint</span>
     <span class='id identifier rubyid_str'>str</span><span class='period'>.</span><span class='id identifier rubyid_unpack'>unpack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>I!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='symbol'>:bool</span>
-    <span class='id identifier rubyid_str'>str</span><span class='period'>.</span><span class='id identifier rubyid_unpack'>unpack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span> <span class='op'>!=</span> <span class='int'>0</span>
+    <span class='id identifier rubyid_str'>str</span><span class='period'>.</span><span class='id identifier rubyid_unpack'>unpack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_map'>map</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_value'>value</span><span class='op'>|</span> <span class='id identifier rubyid_value'>value</span> <span class='op'>!=</span> <span class='int'>0</span> <span class='rbrace'>}</span>
   <span class='kw'>when</span> <span class='symbol'>:long</span>
     <span class='id identifier rubyid_str'>str</span><span class='period'>.</span><span class='id identifier rubyid_unpack'>unpack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>l!*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='symbol'>:ulong</span>
@@ -562,9 +552,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>‘type2str` is not used in GR.rb, so deleted.</p>
-
+    <p><code>type2str</code> is not used in GR.rb, so deleted.</p>
 
   </div>
 </div>
@@ -667,9 +655,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sun Mar 22 01:24:59 2026 by
+  Generated on Tue Sep 22 12:17:02 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.2).
+  0.9.45 (ruby-4.0.7).
 </div>
 
     </div>

@@ -6,13 +6,13 @@
 <title>
   Class: GR::GRAxis
   
-    &mdash; Documentation by YARD 0.9.38
+    &mdash; Documentation by YARD 0.9.45
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "GR::GRAxis";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,7 +96,8 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/gr.rb</dd>
+    <dd>lib/gr.rb
+</dd>
   </dl>
   
 </div>
@@ -126,9 +129,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute draw_axis_line.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute draw_axis_line.</p></div></span>
   
 </li>
 
@@ -153,9 +154,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute label_orientation.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute label_orientation.</p></div></span>
   
 </li>
 
@@ -180,9 +179,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute label_position.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute label_position.</p></div></span>
   
 </li>
 
@@ -207,9 +204,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute major_count.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute major_count.</p></div></span>
   
 </li>
 
@@ -234,9 +229,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute max.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute max.</p></div></span>
   
 </li>
 
@@ -261,9 +254,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute min.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute min.</p></div></span>
   
 </li>
 
@@ -288,9 +279,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute num_ticks.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute num_ticks.</p></div></span>
   
 </li>
 
@@ -315,9 +304,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute org.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute org.</p></div></span>
   
 </li>
 
@@ -342,9 +329,32 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute position.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute position.</p></div></span>
+  
+</li>
+
+    
+      <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#spec-instance_method" title="#spec (instance method)">#<strong>spec</strong>  &#x21d2; Object </a>
+    
+
+    
+  </span>
+  
+  
+  
+    
+    
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute spec.</p></div></span>
   
 </li>
 
@@ -369,9 +379,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute tick.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute tick.</p></div></span>
   
 </li>
 
@@ -396,9 +404,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute tick_labels.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute tick_labels.</p></div></span>
   
 </li>
 
@@ -423,9 +429,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute tick_size.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute tick_size.</p></div></span>
   
 </li>
 
@@ -450,9 +454,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Returns the value of attribute ticks.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Returns the value of attribute ticks.</p></div></span>
   
 </li>
 
@@ -473,7 +475,7 @@
         <li class="public ">
   <span class="summary_signature">
     
-      <a href="#initialize-instance_method" title="#initialize (instance method)">#<strong>initialize</strong>(min: Float::NAN, max: Float::NAN, tick: Float::NAN, org: Float::NAN, position: Float::NAN, major_count: 1, num_ticks: 0, ticks: nil, tick_size: Float::NAN, tick_labels: nil, label_position: Float::NAN, draw_axis_line: 1, label_orientation: 0)  &#x21d2; GRAxis </a>
+      <a href="#initialize-instance_method" title="#initialize (instance method)">#<strong>initialize</strong>(spec: nil, min: Float::NAN, max: Float::NAN, tick: Float::NAN, org: Float::NAN, position: Float::NAN, major_count: 1, num_ticks: 0, ticks: nil, tick_size: Float::NAN, tick_labels: nil, label_position: Float::NAN, draw_axis_line: 1, label_orientation: 0)  &#x21d2; GRAxis </a>
     
 
     
@@ -489,14 +491,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>A new instance of GRAxis.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>A new instance of GRAxis.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 <div id="constructor_details" class="method_details_list">
@@ -505,7 +506,7 @@
     <div class="method_details first">
   <h3 class="signature first" id="initialize-instance_method">
   
-    #<strong>initialize</strong>(min: Float::NAN, max: Float::NAN, tick: Float::NAN, org: Float::NAN, position: Float::NAN, major_count: 1, num_ticks: 0, ticks: nil, tick_size: Float::NAN, tick_labels: nil, label_position: Float::NAN, draw_axis_line: 1, label_orientation: 0)  &#x21d2; <tt><span class='object_link'><a href="" title="GR::GRAxis (class)">GRAxis</a></span></tt> 
+    #<strong>initialize</strong>(spec: nil, min: Float::NAN, max: Float::NAN, tick: Float::NAN, org: Float::NAN, position: Float::NAN, major_count: 1, num_ticks: 0, ticks: nil, tick_size: Float::NAN, tick_labels: nil, label_position: Float::NAN, draw_axis_line: 1, label_orientation: 0)  &#x21d2; <tt><span class='object_link'><a href="" title="GR::GRAxis (class)">GRAxis</a></span></tt> 
   
 
   
@@ -513,9 +514,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns a new instance of GRAxis.</p>
-
+    <p>Returns a new instance of GRAxis.</p>
 
   </div>
 </div>
@@ -528,36 +527,38 @@
       <pre class="lines">
 
 
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
 124
 125
 126
 127
-128
-129
-130
-131
-132
-133
-134
-135
-136
-137
-138
-139
-140
-141
-142
-143</pre>
+128</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 124</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 108</span>
 
-<span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span><span class='lparen'>(</span><span class='label'>min:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span> <span class='label'>max:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span> <span class='label'>tick:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span>
+<span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span><span class='lparen'>(</span><span class='label'>spec:</span> <span class='kw'>nil</span><span class='comma'>,</span> <span class='label'>min:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span> <span class='label'>max:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span> <span class='label'>tick:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span>
                <span class='label'>org:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span> <span class='label'>position:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span>
                <span class='label'>major_count:</span> <span class='int'>1</span><span class='comma'>,</span> <span class='label'>num_ticks:</span> <span class='int'>0</span><span class='comma'>,</span> <span class='label'>ticks:</span> <span class='kw'>nil</span><span class='comma'>,</span>
                <span class='label'>tick_size:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span> <span class='label'>tick_labels:</span> <span class='kw'>nil</span><span class='comma'>,</span>
                <span class='label'>label_position:</span> <span class='const'>Float</span><span class='op'>::</span><span class='const'>NAN</span><span class='comma'>,</span>
                <span class='label'>draw_axis_line:</span> <span class='int'>1</span><span class='comma'>,</span> <span class='label'>label_orientation:</span> <span class='int'>0</span><span class='rparen'>)</span>
+  <span class='ivar'>@spec</span> <span class='op'>=</span> <span class='id identifier rubyid_spec'>spec</span>
   <span class='ivar'>@min</span> <span class='op'>=</span> <span class='id identifier rubyid_min'>min</span>
   <span class='ivar'>@max</span> <span class='op'>=</span> <span class='id identifier rubyid_max'>max</span>
   <span class='ivar'>@tick</span> <span class='op'>=</span> <span class='id identifier rubyid_tick'>tick</span>
@@ -595,9 +596,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute draw_axis_line.</p>
-
+    <p>Returns the value of attribute draw_axis_line.</p>
 
   </div>
 </div>
@@ -610,12 +609,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_draw_axis_line'>draw_axis_line</span>
   <span class='ivar'>@draw_axis_line</span>
@@ -638,9 +637,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute label_orientation.</p>
-
+    <p>Returns the value of attribute label_orientation.</p>
 
   </div>
 </div>
@@ -653,12 +650,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_label_orientation'>label_orientation</span>
   <span class='ivar'>@label_orientation</span>
@@ -681,9 +678,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute label_position.</p>
-
+    <p>Returns the value of attribute label_position.</p>
 
   </div>
 </div>
@@ -696,12 +691,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_label_position'>label_position</span>
   <span class='ivar'>@label_position</span>
@@ -724,9 +719,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute major_count.</p>
-
+    <p>Returns the value of attribute major_count.</p>
 
   </div>
 </div>
@@ -739,12 +732,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_major_count'>major_count</span>
   <span class='ivar'>@major_count</span>
@@ -767,9 +760,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute max.</p>
-
+    <p>Returns the value of attribute max.</p>
 
   </div>
 </div>
@@ -782,12 +773,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_max'>max</span>
   <span class='ivar'>@max</span>
@@ -810,9 +801,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute min.</p>
-
+    <p>Returns the value of attribute min.</p>
 
   </div>
 </div>
@@ -825,12 +814,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_min'>min</span>
   <span class='ivar'>@min</span>
@@ -853,9 +842,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute num_ticks.</p>
-
+    <p>Returns the value of attribute num_ticks.</p>
 
   </div>
 </div>
@@ -868,12 +855,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_num_ticks'>num_ticks</span>
   <span class='ivar'>@num_ticks</span>
@@ -896,9 +883,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute org.</p>
-
+    <p>Returns the value of attribute org.</p>
 
   </div>
 </div>
@@ -911,12 +896,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_org'>org</span>
   <span class='ivar'>@org</span>
@@ -939,9 +924,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute position.</p>
-
+    <p>Returns the value of attribute position.</p>
 
   </div>
 </div>
@@ -954,15 +937,56 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_position'>position</span>
   <span class='ivar'>@position</span>
+<span class='kw'>end</span></pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      
+      <span id="spec=-instance_method"></span>
+      <div class="method_details ">
+  <h3 class="signature " id="spec-instance_method">
+  
+    #<strong>spec</strong>  &#x21d2; <tt>Object</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    <p>Returns the value of attribute spec.</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+103
+104
+105</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
+
+<span class='kw'>def</span> <span class='id identifier rubyid_spec'>spec</span>
+  <span class='ivar'>@spec</span>
 <span class='kw'>end</span></pre>
     </td>
   </tr>
@@ -982,9 +1006,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute tick.</p>
-
+    <p>Returns the value of attribute tick.</p>
 
   </div>
 </div>
@@ -997,12 +1019,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_tick'>tick</span>
   <span class='ivar'>@tick</span>
@@ -1025,9 +1047,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute tick_labels.</p>
-
+    <p>Returns the value of attribute tick_labels.</p>
 
   </div>
 </div>
@@ -1040,12 +1060,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_tick_labels'>tick_labels</span>
   <span class='ivar'>@tick_labels</span>
@@ -1068,9 +1088,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute tick_size.</p>
-
+    <p>Returns the value of attribute tick_size.</p>
 
   </div>
 </div>
@@ -1083,12 +1101,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_tick_size'>tick_size</span>
   <span class='ivar'>@tick_size</span>
@@ -1111,9 +1129,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the value of attribute ticks.</p>
-
+    <p>Returns the value of attribute ticks.</p>
 
   </div>
 </div>
@@ -1126,12 +1142,12 @@
       <pre class="lines">
 
 
-119
-120
-121</pre>
+103
+104
+105</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 119</span>
+      <pre class="code"><span class="info file"># File 'lib/gr.rb', line 103</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_ticks'>ticks</span>
   <span class='ivar'>@ticks</span>
@@ -1147,9 +1163,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sun Mar 22 01:24:59 2026 by
+  Generated on Tue Sep 22 12:17:02 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.2).
+  0.9.45 (ruby-4.0.7).
 </div>
 
     </div>

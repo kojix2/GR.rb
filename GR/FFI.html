@@ -6,13 +6,13 @@
 <title>
   Module: GR::FFI
   
-    &mdash; Documentation by YARD 0.9.38
+    &mdash; Documentation by YARD 0.9.45
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "GR::FFI";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -83,8 +85,9 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/gr/ffi.rb<span class="defines">,<br />
+    <dd>lib/gr/ffi.rb<span class="defines">,<br>
   lib/gr_commons/gr_logger.rb</span>
+
 </dd>
   </dl>
   
@@ -92,9 +95,9 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>FFI Wrapper module for GR. The functions for GR are listed here. Add functions here when a new version of GR is released.</p>
-
+    <p>FFI Wrapper module for GR.
+The functions for GR are listed here.
+Add functions here when a new version of GR is released.</p>
 
   </div>
 </div>
@@ -123,9 +126,8 @@
         <dt id="Vertex-constant" class="">Vertex =
           <div class="docstring">
   <div class="discussion">
-    
-<p><a href="https://github.com/sciapp/gr/blob/master/lib/gr/gr.h">github.com/sciapp/gr/blob/master/lib/gr/gr.h</a> keep same order</p>
-
+    <p><a href="https://github.com/sciapp/gr/blob/master/lib/gr/gr.h">https://github.com/sciapp/gr/blob/master/lib/gr/gr.h</a>
+keep same order</p>
 
   </div>
 </div>
@@ -142,9 +144,7 @@
         <dt id="Point3d-constant" class="">Point3d =
           <div class="docstring">
   <div class="discussion">
-    
-<p>Three-dimensional coordinate</p>
-
+    <p>Three-dimensional coordinate</p>
 
   </div>
 </div>
@@ -162,9 +162,7 @@
         <dt id="DataPoint3d-constant" class="">DataPoint3d =
           <div class="docstring">
   <div class="discussion">
-    
-<p>Data point for ‘gr_volume_nogrid`</p>
-
+    <p>Data point for <code>gr_volume_nogrid</code></p>
 
   </div>
 </div>
@@ -181,9 +179,7 @@
         <dt id="Guess-constant" class="">Guess =
           <div class="docstring">
   <div class="discussion">
-    
-<p>Provides optional extra data for ‘gr_volume_interp_gauss`</p>
-
+    <p>Provides optional extra data for <code>gr_volume_interp_gauss</code></p>
 
   </div>
 </div>
@@ -202,9 +198,7 @@
         <dt id="TriLinear-constant" class="">TriLinear =
           <div class="docstring">
   <div class="discussion">
-    
-<p>Provides optional extra data for ‘gr_volume_interp_tri_linear`</p>
-
+    <p>Provides optional extra data for <code>gr_volume_interp_tri_linear</code></p>
 
   </div>
 </div>
@@ -225,6 +219,7 @@
         <dd><pre class="code"><span class='id identifier rubyid_struct'>struct</span> <span class='lbracket'>[</span>
   <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>double dmin</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
   <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>double dmax</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int action</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
   <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>cpubasedvolume_2pass_priv_t *priv</span><span class='tstring_end'>&#39;</span></span>
 <span class='rbracket'>]</span></pre></dd>
       
@@ -233,7 +228,8 @@
         </dt>
         <dd><pre class="code"><span class='id identifier rubyid_struct'>struct</span> <span class='lbracket'>[</span>
   <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int nc</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
-  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int nntmax</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int cntmax</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int action</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
   <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>hexbin_2pass_priv_t *priv</span><span class='tstring_end'>&#39;</span></span>
 <span class='rbracket'>]</span></pre></dd>
       
@@ -258,6 +254,7 @@
           
         </dt>
         <dd><pre class="code"><span class='id identifier rubyid_struct'>struct</span> <span class='lbracket'>[</span>
+  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>char *spec</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
   <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>double min_val</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='comment'># min conflict with Enumerable min
 </span>  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>double max_val</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='comment'># max conflict with Enumerable max
 </span>  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>double tick</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
@@ -278,8 +275,8 @@
           
         </dt>
         <dd><pre class="code"><span class='id identifier rubyid_struct'>struct</span> <span class='lbracket'>[</span>
-  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>char *format</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
-  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int length</span><span class='tstring_end'>&#39;</span></span>
+  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int scientific</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
+  <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>int decimal_digits</span><span class='tstring_end'>&#39;</span></span>
 <span class='rbracket'>]</span></pre></dd>
       
     </dl>
@@ -304,6 +301,7 @@
   
   
   
+  
   <h2>Method Summary</h2>
   
   <h3 class="inherited">Methods included from <span class='object_link'><a href="../GRCommons/TryExtern.html" title="GRCommons::TryExtern (module)">GRCommons::TryExtern</a></span></h3>
@@ -315,13 +313,14 @@
   
   
   
+  
 
 </div>
 
       <div id="footer">
-  Generated on Sun Mar 22 01:24:59 2026 by
+  Generated on Tue Sep 22 12:17:02 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.2).
+  0.9.45 (ruby-4.0.7).
 </div>
 
     </div>

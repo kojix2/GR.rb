@@ -6,13 +6,13 @@
 <title>
   Class: GRM::Args
   
-    &mdash; Documentation by YARD 0.9.38
+    &mdash; Documentation by YARD 0.9.45
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "GRM::Args";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,7 +96,8 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/grm.rb</dd>
+    <dd>lib/grm.rb
+</dd>
   </dl>
   
 </div>
@@ -137,6 +140,7 @@
 
       
     </ul>
+    
   
     <h2>
       Instance Method Summary
@@ -208,9 +212,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>A new instance of Args.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>A new instance of Args.</p></div></span>
   
 </li>
 
@@ -260,6 +262,7 @@
 
       
     </ul>
+    
   
 
 <div id="constructor_details" class="method_details_list">
@@ -276,9 +279,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns a new instance of Args.</p>
-
+    <p>Returns a new instance of Args.</p>
 
   </div>
 </div>
@@ -291,17 +292,17 @@
       <pre class="lines">
 
 
-74
-75
-76
-77
-78
-79
-80
-81</pre>
+58
+59
+60
+61
+62
+63
+64
+65</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 74</span>
+      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 58</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span><span class='lparen'>(</span><span class='op'>**</span><span class='id identifier rubyid_args'>args</span><span class='rparen'>)</span>
   <span class='ivar'>@args</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_new'>args_new</span>
@@ -338,15 +339,15 @@
       <pre class="lines">
 
 
-66
-67
-68
-69
-70
-71</pre>
+50
+51
+52
+53
+54
+55</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 66</span>
+      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 50</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_try_convert'>try_convert</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='kw'>case</span> <span class='id identifier rubyid_value'>value</span>
@@ -380,12 +381,12 @@
       <pre class="lines">
 
 
-182
-183
-184</pre>
+184
+185
+186</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 182</span>
+      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 184</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_address'>address</span>
   <span class='ivar'>@args</span><span class='period'>.</span><span class='id identifier rubyid_to_i'>to_i</span>
@@ -410,13 +411,13 @@
       <pre class="lines">
 
 
-177
-178
 179
-180</pre>
+180
+181
+182</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 177</span>
+      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 179</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_clear'>clear</span>
   <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_clear'>args_clear</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='rparen'>)</span>
@@ -442,6 +443,22 @@
       <pre class="lines">
 
 
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
 83
 84
 85
@@ -534,10 +551,12 @@
 172
 173
 174
-175</pre>
+175
+176
+177</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 83</span>
+      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 67</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_push'>push</span><span class='lparen'>(</span><span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_key'>key</span> <span class='op'>=</span> <span class='id identifier rubyid_key'>key</span><span class='period'>.</span><span class='id identifier rubyid_to_s'>to_s</span> <span class='kw'>if</span> <span class='id identifier rubyid_key'>key</span><span class='period'>.</span><span class='id identifier rubyid_is_a?'>is_a?</span><span class='lparen'>(</span><span class='const'>Symbol</span><span class='rparen'>)</span>
@@ -570,7 +589,10 @@
     <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='const'>Float</span>
     <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>d</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='symbol'>:double</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
+  <span class='kw'>when</span> <span class='const'>TrueClass</span><span class='comma'>,</span> <span class='const'>FalseClass</span>
+    <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span> <span class='op'>?</span> <span class='int'>1</span> <span class='op'>:</span> <span class='int'>0</span><span class='rparen'>)</span>
   <span class='kw'>when</span> <span class='const'><span class='object_link'><a href="" title="GRM::Args (class)">Args</a></span></span>
+    <span class='ivar'>@references</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_value'>value</span>
     <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_address'>address</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_to_gr'>to_gr</span><span class='period'>.</span><span class='id identifier rubyid_free'>free</span> <span class='op'>=</span> <span class='kw'>nil</span>
   <span class='kw'>when</span> <span class='const'>Array</span>
@@ -597,30 +619,45 @@
     <span class='kw'>case</span> <span class='id identifier rubyid_value'>value</span><span class='lbracket'>[</span><span class='int'>0</span><span class='rbracket'>]</span>
     <span class='kw'>when</span> <span class='const'>String</span>
       <span class='id identifier rubyid_addresses'>addresses</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_collect'>collect</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_v'>v</span><span class='op'>|</span> <span class='const'>Fiddle</span><span class='op'>::</span><span class='const'>Pointer</span><span class='lbracket'>[</span><span class='id identifier rubyid_v'>v</span><span class='rbracket'>]</span><span class='period'>.</span><span class='id identifier rubyid_to_i'>to_i</span> <span class='rbrace'>}</span>
+      <span class='ivar'>@references</span><span class='period'>.</span><span class='id identifier rubyid_concat'>concat</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
+      <span class='id identifier rubyid_packed'>packed</span> <span class='op'>=</span> <span class='id identifier rubyid_addresses'>addresses</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>J*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
+      <span class='ivar'>@references</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_packed'>packed</span>
       <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>nS</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
                     <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_size'>size</span><span class='comma'>,</span>
-                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_addresses'>addresses</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>J*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
-    <span class='kw'>when</span> <span class='const'>Integer</span>
-      <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>nI</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
-                    <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_size'>size</span><span class='comma'>,</span>
-                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
-    <span class='kw'>when</span> <span class='const'>Float</span>
+                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_packed'>packed</span><span class='rparen'>)</span>
+    <span class='kw'>when</span> <span class='const'>Integer</span><span class='comma'>,</span> <span class='const'>Float</span>
+      <span class='kw'>if</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_all?'>all?</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_v'>v</span><span class='op'>|</span> <span class='id identifier rubyid_v'>v</span><span class='period'>.</span><span class='id identifier rubyid_is_a?'>is_a?</span><span class='lparen'>(</span><span class='const'>Integer</span><span class='rparen'>)</span> <span class='rbrace'>}</span>
+        <span class='id identifier rubyid_packed'>packed</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>i*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
+        <span class='ivar'>@references</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_packed'>packed</span>
+        <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>nI</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
+                      <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_size'>size</span><span class='comma'>,</span>
+                      <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_packed'>packed</span><span class='rparen'>)</span>
+        <span class='kw'>return</span>
+      <span class='kw'>end</span>
+
+      <span class='id identifier rubyid_packed'>packed</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_map'>map</span><span class='lparen'>(</span><span class='op'>&amp;</span><span class='symbol'>:to_f</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>d*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
+      <span class='ivar'>@references</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_packed'>packed</span>
       <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>nD</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
                     <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_size'>size</span><span class='comma'>,</span>
-                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>d*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
+                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_packed'>packed</span><span class='rparen'>)</span>
     <span class='kw'>when</span> <span class='const'><span class='object_link'><a href="" title="GRM::Args (class)">Args</a></span></span>
+      <span class='ivar'>@references</span><span class='period'>.</span><span class='id identifier rubyid_concat'>concat</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
+      <span class='id identifier rubyid_packed'>packed</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_collect'>collect</span><span class='lparen'>(</span><span class='op'>&amp;</span><span class='symbol'>:address</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>J*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
+      <span class='ivar'>@references</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_packed'>packed</span>
       <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>nA</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
                     <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_size'>size</span><span class='comma'>,</span>
-                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_collect'>collect</span><span class='lparen'>(</span><span class='op'>&amp;</span><span class='symbol'>:address</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>J*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
+                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_packed'>packed</span><span class='rparen'>)</span>
       <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_each'>each</span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_v'>v</span><span class='op'>|</span>
         <span class='id identifier rubyid_v'>v</span><span class='period'>.</span><span class='id identifier rubyid_to_gr'>to_gr</span><span class='period'>.</span><span class='id identifier rubyid_free'>free</span> <span class='op'>=</span> <span class='kw'>nil</span>
       <span class='kw'>end</span>
     <span class='kw'>else</span>
       <span class='id identifier rubyid_vs'>vs</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_collect'>collect</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_v'>v</span><span class='op'>|</span> <span class='const'><span class='object_link'><a href="" title="GRM::Args (class)">Args</a></span></span><span class='period'>.</span><span class='id identifier rubyid_new'><span class='object_link'><a href="#initialize-instance_method" title="GRM::Args#initialize (method)">new</a></span></span><span class='lparen'>(</span><span class='op'>**</span><span class='id identifier rubyid_v'>v</span><span class='rparen'>)</span> <span class='rbrace'>}</span>
       <span class='ivar'>@references</span><span class='period'>.</span><span class='id identifier rubyid_concat'>concat</span><span class='lparen'>(</span><span class='id identifier rubyid_vs'>vs</span><span class='rparen'>)</span>
+      <span class='id identifier rubyid_packed'>packed</span> <span class='op'>=</span> <span class='id identifier rubyid_vs'>vs</span><span class='period'>.</span><span class='id identifier rubyid_collect'>collect</span><span class='lparen'>(</span><span class='op'>&amp;</span><span class='symbol'>:address</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>J*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
+      <span class='ivar'>@references</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_packed'>packed</span>
       <span class='const'><span class='object_link'><a href="../GRM.html" title="GRM (module)">GRM</a></span></span><span class='period'>.</span><span class='id identifier rubyid_args_push'>args_push</span><span class='lparen'>(</span><span class='ivar'>@args</span><span class='comma'>,</span> <span class='id identifier rubyid_key'>key</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>nA</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span>
                     <span class='symbol'>:int</span><span class='comma'>,</span> <span class='id identifier rubyid_value'>value</span><span class='period'>.</span><span class='id identifier rubyid_size'>size</span><span class='comma'>,</span>
-                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_vs'>vs</span><span class='period'>.</span><span class='id identifier rubyid_collect'>collect</span><span class='lparen'>(</span><span class='op'>&amp;</span><span class='symbol'>:address</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_pack'>pack</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>J*</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
+                    <span class='symbol'>:voidp</span><span class='comma'>,</span> <span class='id identifier rubyid_packed'>packed</span><span class='rparen'>)</span>
       <span class='id identifier rubyid_vs'>vs</span><span class='period'>.</span><span class='id identifier rubyid_each'>each</span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_v'>v</span><span class='op'>|</span>
         <span class='id identifier rubyid_v'>v</span><span class='period'>.</span><span class='id identifier rubyid_to_gr'>to_gr</span><span class='period'>.</span><span class='id identifier rubyid_free'>free</span> <span class='op'>=</span> <span class='kw'>nil</span>
       <span class='kw'>end</span>
@@ -652,12 +689,12 @@
       <pre class="lines">
 
 
-186
-187
-188</pre>
+188
+189
+190</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 186</span>
+      <pre class="code"><span class="info file"># File 'lib/grm.rb', line 188</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_to_gr'>to_gr</span>
   <span class='ivar'>@args</span>
@@ -672,9 +709,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sun Mar 22 01:24:59 2026 by
+  Generated on Tue Sep 22 12:17:02 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.2).
+  0.9.45 (ruby-4.0.7).
 </div>
 
     </div>
